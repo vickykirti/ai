@@ -2,6 +2,7 @@ import "dotenv/config";
 import Groq from "groq-sdk";
 const groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
 
+// This was the old way (original generate file)
 const generate = async (queryDescription) => {
   //   const daVinci = async (queryDescription) => {
   //     const response = await openaiClient.createCompletion({

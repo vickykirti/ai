@@ -29,6 +29,12 @@ export default function App() {
     <main className={styles.main}>
       <img src={sqlServer} className={styles.icon} alt="SQL server" />
       <h3>Generate SQL</h3>
+      <h4>How to use:</h4>
+      <h4>
+        Assume your database has two tables (users and orders) and their
+        columns. It's a stand-in for a real schema.
+      </h4>
+
       <form onSubmit={onSubmit}>
         <input
           type="text"
